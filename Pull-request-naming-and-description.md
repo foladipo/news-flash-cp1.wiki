@@ -1,12 +1,11 @@
-#PR Naming
-
-<descriptive title>
+## **Naming Pull Requests**
+First, add a descriptive title:
 
 Example
 
 Add email login
 
-#PR Description Template (Markdown)
+## Pull Request Description Template (using Markdown)
 
 The description should contain the following headings and the related content:
 
