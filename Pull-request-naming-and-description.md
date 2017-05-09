@@ -1,7 +1,7 @@
 ## **Naming Pull Requests**
-First, add a descriptive title:
+First, add a descriptive title.
 
-Example
+#### Example:
 
 Add email login
 
