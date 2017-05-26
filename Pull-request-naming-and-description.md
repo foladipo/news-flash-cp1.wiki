@@ -17,7 +17,7 @@ The description should contain the following headings and the related content:
 
     #### Any background context you want to provide?
 
-    #### What are the relevant pivotal tracker stories?
+    #### What are the relevant Trello cards?
 
     #### Screenshots (if appropriate)
 
